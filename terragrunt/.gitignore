@@ -1,0 +1,19 @@
+# Terraform / Terragrunt
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terragrunt-cache/
+.cache/
+
+# Module build artifacts (Lambda zips staged by archive_file)
+modules/*/.cache/
+# The repo root ignores every env/ directory (frontend .env tooling);
+# our Terragrunt environments live under terragrunt/env/ and must ship.
+!env/
